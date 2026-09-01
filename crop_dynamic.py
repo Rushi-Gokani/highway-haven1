@@ -1,6 +1,8 @@
 from PIL import Image, ImageChops
 import sys
 
+import utils.transport
+import utils.session
 def crop_image_dynamic(img_path, output_path):
     img = Image.open(img_path).convert('RGBA')
     bg_color = img.getpixel((0,0))
