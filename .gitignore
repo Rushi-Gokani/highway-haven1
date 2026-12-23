@@ -10,4 +10,7 @@ coverage/
 *.zip
 dist*.zip
 dist/
-config.bat
+.env
+.env.*
+!.env.example
+!.env.sample
